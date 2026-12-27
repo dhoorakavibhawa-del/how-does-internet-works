@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore how the internet works through interactive visualizations.">
+    <title>Internet Explorer — How the Internet Works</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        
+        <div class="nav-links">
+            <a href="#learn">Learn</a>
+            <a href="#journey">Journey</a>
+            <a href="#simulation">Simulation</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">AN INTERACTIVE EXPLORABLE</p>
+            <h1>How does the<br> <span>Internet work?</span></h1>
+            <p class="hero-description">
+                Every click, every message, every video.
+                Discover the incredible journey of data
+                that connects the world.
+            </p>
+            <a href="#learn" class="primary-btn">Start Exploring ↓</a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="globe">🌐</div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <span class="node node-one">●</span>
+            <span class="node node-two">●</span>
+            <span class="node node-three">●</span>
+        </div>
+    </header>
+
+    <main>
+        <section id="learn" class="section">
+            <p class="eyebrow">01 — THE BASICS</p>
+            <h2>What is the Internet?</h2>
+            <p class="section-description">
+                The Internet is a massive global network
+                connecting billions of devices together.
+                It allows computers to exchange information
+                across the world.
+            </p>
+
+            <div class="info-grid">
+                <article class="info-card">
+                    <div class="card-icon">💻</div>
+                    <h3>Devices</h3>
+                    <p>Your computer or phone sends and receives information.</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">📡</div>
+                    <h3>Connections</h3>
+                    <p>Cables, wireless signals and networks carry data.</p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">🖥️</div>
+                    <h3>Servers</h3>
+                    <p>Servers store websites and send information when requested.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="journey" class="section journey-section">
+            <p class="eyebrow">02 — THE JOURNEY</p>
+            <h2>Follow the data</h2>
+            <p class="section-description">
+                What happens when you open a website?
+                Follow the journey step by step.
+            </p>
+
+            <div class="journey-list">
+                <div class="journey-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Your Device</h3>
+                        <p>You request a website using your browser.</p>
+                    </div>
+                </div>
+
+                <div class="journey-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Router</h3>
+                        <p>Your router forwards the request into the network.</p>
+                    </div>
+                </div>
+
+                <div class="journey-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Internet Network</h3>
+                        <p>Data travels through interconnected networks.</p>
+                    </div>
+                </div>
+
+                <div class="journey-step">
+                    <span>04</span>
+                    <div>
+                        <h3>Web Server</h3>
+                        <p>The server receives your request and sends back website data.</p>
+                    </div>
+                </div>
+
+                <div class="journey-step">
+                    <span>05</span>
+                    <div>
+                        <h3>Back to You</h3>
+                        <p>Your browser receives the data and displays the website.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dns-section">
+            <p class="eyebrow">03 — DNS EXPLAINED</p>
+            <h2>How does DNS work?</h2>
+            <p class="section-description">
+                DNS works like the Internet's phonebook.
+                It helps find the IP address connected to a domain name.
+            </p>
+
+            <div class="dns-box">
+                <div class="dns-item">
+                    <span>WEBSITE NAME</span>
+                    <strong>example.com</strong>
+                </div>
+                <div class="dns-arrow">↓</div>
+                <div class="dns-item">
+                    <span>DNS LOOKUP</span>
+                    <strong>Finding the address...</strong>
+                </div>
+                <div class="dns-arrow">↓</div>
+                <div class="dns-item">
+                    <span>IP ADDRESS</span>
+                    <strong>93.184.216.34</strong>
+                </div>
+            </div>
+            <p class="note">Example IP address for learning purposes.</p>
+        </section>
+
+        <section id="simulation" class="section simulation-section">
+            <p class="eyebrow">04 — TRY IT YOURSELF</p>
+            <h2>Send a data packet</h2>
+            <p class="section-description">
+                Click the button and watch a simulated
+                data request travel across the network.
+            </p>
+
+            <div class="simulation">
+                <div class="network">
+                    <div class="network-node">
+                        <div class="network-icon">💻</div>
+                        <span>Your Device</span>
+                    </div>
+
+                    <div class="network-line">
+                        <div class="packet" id="packet"></div>
+                    </div>
+
+                    <div class="network-node">
+                        <div class="network-icon">📡</div>
+                        <span>Router</span>
+                    </div>
+
+                    <div class="network-line">
+                        <div class="packet" id="packet2"></div>
+                    </div>
+
+                    <div class="network-node">
+                        <div class="network-icon">🖥️</div>
+                        <span>Server</span>
+                    </div>
+                </div>
+
+                <p id="simulation-status">Ready to send your data.</p>
+
+                <button id="send-btn" class="primary-btn">
+                    Send Data Packet →
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>INTERNET.LAB — Explore how technology connects us.</p>
+        <p>Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
